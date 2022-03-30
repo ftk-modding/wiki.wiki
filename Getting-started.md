@@ -1,5 +1,3 @@
-# Getting started
-
 This is short guide to get things started on FTK mod development. Knowledge of C# programming language is required and at least basic understanding of Unity base concepts is recommended.
 
 ## Bepinex installation
